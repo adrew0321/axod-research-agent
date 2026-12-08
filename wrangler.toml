@@ -24,7 +24,7 @@ remote = true
 [vars]
 # AI Gateway URL — all Claude calls route through here for logging/caching
 AI_GATEWAY_URL = "https://gateway.ai.cloudflare.com/v1/243a3def5fcf5f0db8918ee9f75daebd/axod-research/anthropic"
-ALLOWED_ORIGIN = "https://axodcreative.pages.dev"
+ALLOWED_ORIGIN = "https://axodcreative.com"
 
 # Secrets are set via: wrangler secret put <NAME>
 # Required secrets:
