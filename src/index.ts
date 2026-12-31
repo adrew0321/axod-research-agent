@@ -48,6 +48,8 @@ export default {
     let allowedOrigin = env.ALLOWED_ORIGIN || '*';
     if (origin) {
       const isAllowed = 
+        origin === 'https://axodcreative.com' ||
+        origin === 'https://www.axodcreative.com' ||
         origin === 'https://axodcreative.pages.dev' ||
         origin === 'https://www.axodcreative.pages.dev' ||
         /^https:\/\/([a-z0-9-]+\.)?axodcreative\.pages\.dev$/.test(origin) ||
